@@ -1,7 +1,8 @@
 # Aço de Norte a Sul — site
 
-Site institucional do Aço de Norte a Sul (cutelaria e leilões de peças selecionadas, Brasília/DF), publicado com GitHub Pages.
+Site de conteúdo do Aço de Norte a Sul: curiosidades sobre o uso de facas, sobrevivencialismo com facas e artigos de história de facas e espadas, com divulgação do Instagram.
 
+- Site: https://acodenorteasul.github.io/
 - Instagram: https://www.instagram.com/aco.de.norte.a.sul/
 - E-mail: acodenorteasul@gmail.com
 
