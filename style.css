@@ -379,3 +379,21 @@ footer a { color: var(--laranja-claro); }
   .cards { grid-template-columns: 1fr; }
   .insta-box { flex-direction: column; text-align: center; }
 }
+
+.botao-zap { background: #1faa55; border-color: #1faa55; color: #fff; }
+.botao-zap:hover { background: #178a44; }
+.zap-flutuante {
+  position: fixed; right: 1rem; bottom: 1rem; z-index: 50;
+  background: #1faa55; color: #fff; font-weight: 800; text-decoration: none;
+  padding: .8rem 1.1rem; border-radius: 999px; box-shadow: 0 8px 24px rgba(0,0,0,.25);
+}
+.filtros { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: 1.4rem; }
+.filtro {
+  border: 1px solid var(--linha); background: #fffaf0; color: var(--texto);
+  padding: .5rem .9rem; border-radius: 999px; font-weight: 700; cursor: pointer;
+}
+.filtro.ativo { background: var(--fundo); color: var(--creme); }
+.fontes { background: #fffaf0; border: 1px solid var(--linha); border-radius: 16px; padding: 1.2rem 1.4rem; margin: 2rem 0; }
+.fontes h2 { margin-top: 0; font-size: 1.3rem; }
+.fontes li { margin: .35rem 0; }
+.card[hidden] { display: none; }
