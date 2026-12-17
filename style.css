@@ -397,3 +397,19 @@ footer a { color: var(--laranja-claro); }
 .fontes h2 { margin-top: 0; font-size: 1.3rem; }
 .fontes li { margin: .35rem 0; }
 .card[hidden] { display: none; }
+
+/* Blocos de afiliados (Publicidade) */
+.afiliados { background: #fffaf0; border: 1px solid var(--linha); border-radius: 18px; padding: 1.4rem; margin: 0 clamp(1rem, 6vw, 5rem) 2rem; }
+.afiliados-selo { text-transform: uppercase; letter-spacing: .12em; font-size: .72rem; font-weight: 800; color: var(--laranja); margin: 0 0 .4rem; }
+.afiliados h2 { margin-top: 0; font-size: 1.3rem; }
+.afiliados-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: .8rem; margin: 1rem 0; }
+.afiliado-card { display: flex; flex-direction: column; justify-content: space-between; align-items: flex-start; gap: .8rem; min-height: 48px; background: #fff; border: 1px solid var(--linha); border-radius: 14px; padding: 1rem; text-decoration: none; font-weight: 700; color: var(--texto); transition: transform .2s ease, border-color .2s ease; }
+.afiliado-card:hover { transform: translateY(-2px); border-color: var(--laranja); }
+.afiliado-card:focus-visible { outline: 3px solid var(--laranja); outline-offset: 3px; }
+.afiliado-cta { font-size: .78rem; font-weight: 800; text-transform: uppercase; letter-spacing: .08em; color: #fff; background: var(--laranja); border-radius: 999px; padding: .3rem .7rem; }
+.afiliados-nota { color: var(--suave); font-size: .88rem; margin: 0; }
+@media (prefers-reduced-motion: reduce) {
+  .afiliado-card { transition: none; }
+  .afiliado-card:hover { transform: none; }
+}
+
